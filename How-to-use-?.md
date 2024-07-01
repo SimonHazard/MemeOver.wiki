@@ -1,5 +1,3 @@
-# Welcome to the MemeOver wiki!
-
 French below :arrow_down: 
 
 ## How do I use MemeOver?
